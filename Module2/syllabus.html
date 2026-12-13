@@ -1,0 +1,88 @@
+<!--Lab 2.4 Nested list. Create syllabus.html showing the four years of BITM as an ordered list. Inside
+each year, list the two semesters, and inside each semester list at least three subjects, so the page
+has three levels of lists. Use a different numbering or bullet type at each level.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nested list</title>
+</head>
+<body>
+    <ol>
+        <li>BITM</li>
+        <ol type="I">
+            <li>First year
+                <ol type="1">
+                    <li>First sem
+                        <ul type="square">
+                            <li> English I</li>
+                            <li> Basic Mathematics</li>
+                            <li> Foundation of Business Management</li>
+                        </ul>
+                    </li>
+                    <li>Second sem
+                        <ul type="Circle">
+                            <li>  Digital Logic</li>
+                            <li> Object Oriented Programming in Java</li>
+                            <li> Discrete Structure </li>
+                        </ul>
+                    </li>
+                </ol>
+            </li>
+            <li>Second year
+                <ol type="1" start="3">
+                    <li>Third sem
+                        <ol type="a">
+                            <li>Microprocessor and Computer Architecture</li>
+                            <li> Web Programming I</li>
+                            <li>  Database Management System </li>
+                        </ol>
+                    </li>
+                    <li>Fourth sem
+                        <ul type="square">
+                            <li> Web Programming II </li>
+                            <li> Data Structure and Algorithms</li>
+                            <li> Computer Networking</li>
+                        </ul>
+                    </li>
+                </ol>
+            </li>
+            <li>Third year
+                <ol type="1" start="5">
+                    <li>Fifth sem 
+                        <ul type="Circle">
+                            <li> Artificial Intelligence</li>
+                            <li> Cyber Security II </li>
+                            <li> Fundamentals of Marketing</li>
+                        </ul></li>
+                    <li>Sixth sem
+                        <ul type="disc">
+                            <li> Fundamentals of Corporate Finance</li>
+                            <li> Business Environment</li>
+                            <li> Business Research Methods  </li>
+                        </ul>
+                    </li>
+                </ol>
+            </li>
+            <li>Fourth year
+                <ol type="1" start="7">
+                    <li>Seventh sem
+                         <ul type="square">
+                            <li>Strategic Management</li>
+                            <li>Elective I </li>
+                            <li>Operations Management </li>
+                        </ul>
+                    </li>
+                    <li>Eighth sem
+                         <ol type="i">
+                            <li>E-Commerce and Digital Marketing</li>
+                            <li> Elective II </li>
+                            <li>Cloud Computing  </li>
+                        </ol>
+                    </li>
+                </ol>
+            </li>
+        </ol>
+    </ol>
+</body>
+</html>

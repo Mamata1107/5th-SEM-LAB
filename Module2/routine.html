@@ -1,0 +1,97 @@
+<!--Lab 2.10 Class routine. Create routine.html with your weekly routine from Sunday to Friday and at
+least five periods a day. Use rowspan for a subject taught over two periods, colspan for a lab
+that covers three periods, and a single cell for the break that spans every day of the week.-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weekly Class Routine</title>
+</head>
+<body>
+
+    <h1>Weekly Class Routine</h1>
+
+    <table border="1" cellpadding="2" cellspacing="0" width="100%">
+
+        <caption><strong>Weekly Class Routine</strong></caption>
+
+        <!-- Table Header -->
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>6:30 - 7:30</th>
+                <th>7:30 - 8:30</th>
+                <th>8:30 - 9:30</th>
+                <th>9:30 - 10:00</th>
+                <th>10:00 - 11:00</th>
+                <th>11:00 - 12:00</th>
+                <th>12:00 - 1:00</th>
+            </tr>
+        </thead>
+
+        <!-- Table Body -->
+        <tbody>
+
+            <tr>
+                <th>Sunday</th>
+                <td rowspan="2">DAA</td>
+                <td>SAD</td>
+                <td>Multimedia</td>
+                <td rowspan="6">Break</td>
+                <td colspan="3">Web Technology Lab</td>
+            </tr>
+
+            <tr>
+                <th>Monday</th>
+                <td>Cryptography</td>
+                <td>Simulation and Modeling</td>
+                <td>Web Technology</td>
+                <td>DAA</td>
+                <td>SAD</td>
+            </tr>
+
+            <tr>
+                <th>Tuesday</th>
+                <td>Multimedia</td>
+                <td rowspan="2">Cryptography</td>
+                <td>DAA</td>
+                <td>Simulation and Modeling</td>
+                <td>Web Technology</td>
+                <td>SAD</td>
+            </tr>
+
+            <tr>
+                <th>Wednesday</th>
+                <td>Web Technology</td>
+                <td>Multimedia</td>
+                <td colspan="3">Multimedia Lab</td>
+            </tr>
+
+            <tr>
+                <th>Thursday</th>
+                <td>Simulation and Modeling</td>
+                <td>DAA</td>
+                <td>SAD</td>
+                <td>Cryptography</td>
+                <td>Multimedia</td>
+                <td>Web Technology</td>
+            </tr>
+
+            <tr>
+                <th>Friday</th>
+                <td>Cryptography</td>
+                <td>Web Technology</td>
+                <td>Simulation and Modeling</td>
+                <td>DAA</td>
+                <td>SAD</td>
+                <td>Multimedia</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</body>
+</html>

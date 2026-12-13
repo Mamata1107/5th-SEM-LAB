@@ -1,0 +1,62 @@
+<!--Lab 2.9 Mark sheet with mergedcells. Create marksheet.html with columns for Roll No and Name,
+then a heading “Marks” that spans three sub columns Theory, Practical and Total, then Grade.
+The Roll No, Name and Grade headings must span two header rows.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Marksheet</title>
+</head>
+<body>
+
+    <table border="1" cellspacing="0" cellpadding="5" width="50%">
+
+        <thead>
+            <tr>
+                <th rowspan="2">Roll No</th>
+                <th rowspan="2">Name</th>
+                <th colspan="3">Marks</th>
+                <th rowspan="2">Grade</th>
+            </tr>
+
+            <tr>
+                <th>Theory</th>
+                <th>Practical</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Mamata</td>
+                <td>45</td>
+                <td>25</td>
+                <td>70</td>
+                <td>A</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Isha</td>
+                <td>40</td>
+                <td>28</td>
+                <td>68</td>
+                <td>B+</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Rupika</td>
+                <td>42</td>
+                <td>30</td>
+                <td>72</td>
+                <td>A</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+</body>
+</html>
