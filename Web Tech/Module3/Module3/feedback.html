@@ -1,0 +1,62 @@
+<!--Lab 3.7 Feedback form. Create feedback.html that asks for name and email, a rating of the course
+using five radio buttons, what the student liked using checkboxes, a dropdown for the semester,
+comments in a text area, and a submit button. Send the data with the get method, submit it once
+and write the URL you see in the address bar as a comment.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+</head>
+<body>
+    <form method="get">
+        <fieldset>
+            <legend>Feedback Form</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <label for="rating">Rating:</label>
+            <input type="radio" id="excellent" name="rating" value="excellent">
+            <label for="excellent">Excellent</label>
+            <input type="radio" id="good" name="rating" value="good">
+            <label for="good">Good</label>
+            <input type="radio" id="average" name="rating" value="average">
+            <label for="average">Average</label>
+            <input type="radio" id="poor" name="rating" value="poor">
+            <label for="poor">Poor</label>
+            <input type="radio" id="veryPoor" name="rating" value="veryPoor">
+            <label for="veryPoor">Very Poor</label>
+            <br><br>
+            <label for="liked">What did you like?</label>
+            <input type="checkbox" id="content" name="liked" value="content">
+            <label for="content">Content</label>
+            <input type="checkbox" id="presentation" name="liked" value="presentation">
+            <label for="presentation">Presentation</label>
+            <input type="checkbox" id="interaction" name="liked" value="interaction">
+            <label for="interaction">Interaction</label>
+            <br><br>
+            <label for="semester">Semester:</label>
+            <select id="semester" name="semester" required>
+                <option value="">Select a semester</option>
+                <option value="first">First</option>
+                <option value="second">Second</option>
+                <option value="third">Third</option>
+                <option value="fourth">Fourth</option>
+                <option value="fifth">Fifth</option>
+                <option value="sixth">Sixth</option>    
+                <option value="seventh">Seventh</option>
+                <option value="eighth">Eighth</option>
+            </select>
+            <br><br>
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="4" required></textarea>
+            <br><br>
+            <input type="submit" value="Submit">
+
+        </fieldset>
+    </form>
+</body>
+</html>

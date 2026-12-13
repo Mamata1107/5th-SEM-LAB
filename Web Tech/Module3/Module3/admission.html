@@ -1,0 +1,73 @@
+<!--Lab 3.5 Grouped form. Create admission.html with three fieldsets, each with a legend: Personal
+Details, Academic Details (school name, +2 stream as a dropdown, GPA as a number with steps
+of 0.01) and Documents (photo and transcript upload). End with a declaration checkbox that is
+required.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admission Form</title>
+</head>
+<body>
+    <h2>Admission Form</h2>
+    <form method="post">
+        <fieldset>
+            <legend>Personal Details</legend>
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" required>
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required>
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+            <label for="gender">Gender:</label>
+            <input type="radio" id="female" name="gender" value="female" required>
+            <label for="female">Female</label>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            <br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Details</legend>
+            <label for="school">School Name:</label>
+            <input type="text" id="school" name="school" required>
+
+            <br><br>
+
+            <label for="stream">+2 Stream:</label>
+            <select id="stream" name="stream" required>
+                <option value="">Select Stream</option>
+                <option value="science">Science</option>
+                <option value="commerce">Commerce</option>
+                <option value="humanities">Humanities</option>
+            </select>
+
+            <br><br>
+
+            <label for="gpa">GPA:</label>
+            <input type="number" id="gpa" name="gpa" step="0.01" min="0" max="10" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Documents</legend>
+            <label for="photo">Upload Photo:</label>
+            <input type="file" id="photo" name="photo" accept="image/*" required>
+
+            <br><br>
+
+            <label for="transcript">Upload Transcript:</label>
+            <input type="file" id="transcript" name="transcript" accept=".pdf,.doc,.docx" required>
+        </fieldset>
+
+        <br><br>
+
+        <input type="checkbox" id="declaration" name="declaration" required>
+        <label for="declaration">I declare that all the information provided is true and correct.</label>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

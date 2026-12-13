@@ -1,0 +1,28 @@
+<!--Lab 3.4 File upload. Create apply.html for a job application that uploads a CV and a photo and
+sends a hidden job code. Choose the correct method and enctype, and explain your choice in a
+comment.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Application</title>
+</head>
+<body>
+    <h2>Job Application</h2>
+    <form method="post" enctype="multipart/form-data">
+        <input type="hidden" name="jobCode" value="12345">
+
+        <label for="cv">Upload CV:</label>
+        <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+
+        <br><br>
+
+        <label for="photo">Upload Photo:</label>
+        <input type="file" id="photo" name="photo" accept="image/*" required>
+
+        <br><br>
+
+        <input type="submit" value="Apply">
+    </form>
+</body>
+</html>

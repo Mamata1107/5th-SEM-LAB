@@ -1,0 +1,73 @@
+<!--Lab 3.6 Data entry form in a table. Create employee.html, a data entry form for a company in
+which the labels are in the first column and the controls in the second column of a table.
+Include employee ID as a hidden field, name, department as a dropdown, joining date, salary,
+employment type as radio buttons, skills as checkboxes, a short bio and Save, Reset and a plain
+button.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Form</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Employee Details</legend>
+            <table>
+                <tr>
+                    <td><label for="employeeId">Employee ID:</label></td>
+                    <td><input type="hidden" id="employeeId" name="employeeId" value="E12345"></td>
+                </tr>
+                <tr>
+                    <td><label for="name">Name:</label></td>
+                    <td><input type="text" id="name" name="name" required></td>
+                </tr>
+                <tr>
+                    <td><label for="department">Department:</label></td>
+                    <td>
+                        <select id="department" name="department" required>
+                            <option value="">Select a department</option>
+                            <option value="hr">HR</option>
+                            <option value="it">IT</option>
+                            <option value="finance">Finance</option>
+                            <option value="marketing">Marketing</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="joiningDate">Joining Date:</label></td>
+                    <td><input type="date" id="joiningDate" name="joiningDate" required></td>
+                </tr>
+                <tr>
+                    <td><label for="salary">Salary:</label></td>
+                    <td><input type="number" id="salary" name="salary" required></td>
+                </tr>
+                <tr>
+                    <td>Employment Type:</td>
+                    <td>
+                        <input type="radio" id="fullTime" name="employmentType" value="fullTime" required>
+                        <label for="fullTime">Full-Time</label>
+
+                        <input type="radio" id="partTime" name="employmentType" value="partTime">
+                        <label for ="partTime">Part-Time</label>
+
+                        <input type ="radio" id ="contractor" name ="employmentType" value ="contractor">
+                        <label for ="contractor">Contractor</label>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>Skills:</td>
+                    <td>
+                        <input type="checkbox" id="java" name="skills" value="java">
+                        <label for="java">Java</label>
+
+                        <input type="checkbox" id="python" name="skills" value="python">
+                        <label for="python">Python</label>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>
