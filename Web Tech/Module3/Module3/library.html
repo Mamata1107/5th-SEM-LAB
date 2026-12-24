@@ -1,0 +1,32 @@
+<!--lab 3.8-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Library Membership</title></head>
+<body>
+<h1>Library Membership Form</h1>
+<form action="#" method="post" enctype="multipart/form-data">
+  <fieldset><legend>Member Details</legend>
+    <label for="libname">Full name:</label>
+    <input type="text" id="libname" name="name" placeholder="Your name"><br><br>
+    <label for="birth">Date of birth:</label>
+    <input type="date" id="birth" name="dob"><br><br>
+    Member type:
+    <input type="radio" id="student" name="member_type" value="Student" checked><label for="student">Student</label>
+    <input type="radio" id="teacher" name="member_type" value="Teacher"><label for="teacher">Teacher</label>
+  </fieldset>
+  <fieldset><legend>Preferences</legend>
+    Favourite sections:
+    <input type="checkbox" id="it" name="sections" value="IT"><label for="it">IT</label>
+
+    <input type="checkbox" id="novels" name="sections" value="Novels"><label for="novels">Novels</label>
+    <input type="checkbox" id="science" name="sections" value="Science"><label for="science">Science</label><br><br>
+    <label for="plan">Plan:</label>
+    <select id="plan" name="plan"><option>6 months</option><option>1 year</option></select><br><br>
+    <label for="note">Note:</label><br><textarea id="note" name="note" rows="3" cols="30"></textarea><br><br>
+    <label for="libphoto">Photo:</label><input type="file" id="libphoto" name="photo" accept="image/*">
+  </fieldset><br>
+  <button type="submit">Register</button><button type="reset">Clear</button>
+</form>
+</body>
+</html>
