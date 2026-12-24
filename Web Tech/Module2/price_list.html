@@ -1,0 +1,69 @@
+<!--Lab 2.12 Complete table. Create price_list.html for a restaurant menu that uses every table element
+and attribute taught: caption, thead, tbody, tfoot, th, td, colspan, rowspan, border, cellpadding,
+cellspacing and width. Group items under category rows such as Momo, Chowmein and Drinks,
+show half plate and full plate prices, and show the opening hours in the footer.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+</head>
+<body>
+    <table border="1" cellpadding="0" cellspacing="1" width="50%">
+  <caption>Menu </caption>
+  <thead>
+    <tr>
+        <th>Item</th>
+        <th>Half Plate (Rs.)</th>
+        <th>Full Plate (Rs.)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <th colspan="3">Momo</th>
+    </tr>
+    <tr>
+        <td>Veg Momo</td>
+        <td>100</td>
+        <td>180</td>
+    </tr>
+    <tr>
+        <td>Chicken Momo</td>
+        <td>140</td>
+        <td>250</td>
+    </tr>
+    <tr>
+        <th colspan="3">Chowmein</th>
+    </tr>
+    <tr>
+        <td>Veg Chowmein</td>
+        <td>100</td>
+        <td>180</td>
+    </tr>
+    <tr>
+        <td>Chicken Chowmein</td>
+        <td>140</td>
+        <td>250</td>
+    </tr>
+    <tr>
+        <th colspan="3">Drinks</th>
+    </tr>
+    <tr>
+        <td>Tea</td>
+        <td colspan="2">30 per cup</td>
+    </tr>
+    <tr>
+        <td>Juice</td>
+        <td colspan="2">100 per glass</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="3">Opening hours: 8:00 AM – 7:00 PM</td>
+    </tr>
+  </tfoot>
+</table>
+</body>
+</html>
