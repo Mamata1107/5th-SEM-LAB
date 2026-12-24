@@ -1,0 +1,40 @@
+<!--Lab 4.1 Audiopage. Create music.htmlwith three songs. Each song must have a heading, the singer’s
+name, an audio player with controls that offers two file formats through source elements, and a
+message for browsers that cannot play audio. Make one song loop.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Page</title>
+</head>
+<body>
+    <!-- Song 1 -->
+    <h2>Herana Hera Kanchha</h2>
+    <p>Singers:  Aruna Lama & Jitendra Bardewa</p>
+    <audio controls>
+        <source src="herana_hera_kanchha.mp3" type="audio/mpeg">
+        <source src="herana_hera_kanchha.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Song 2 -->
+    <h2>Paat Bajaudai</h2>
+    <p>Singers: Premraja Mahat & Komal Oli</p>
+    <audio controls>
+        <source src="paat_bajaudai.mp3" type="audio/mpeg">
+        <source src="paat_bajaudai.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Song 3 -->
+    <h2>Phool Pati Bhakera Manakamana...</h2>
+    <p>Singers: Udit Narayan Jha & Sadhana Sargam</p>
+    <audio controls loop>
+        <source src="phool_pati_bhakera_manakamana.mp3" type="audio/mpeg">
+        <source src="phool_pati_bhakera_manakamana.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+    </audio>    
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!--Lab 4.2 Video page. Create videos.html with two videos: one with controls, a poster image and a
+size of 480 by 270, and one that plays muted and automatically on loop. Add a short description
+under each video.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Page</title>
+</head>
+<body>
+    <!-- Video 1 -->
+    <h2>Video 1: Spy x Family</h2>
+    <video width="480" height="270" controls poster="Spy x Family.jpg">
+        <source src="spy_x_family.mp4" type="video/mp4">
+        <source src="spy_x_family.webm" type="video/webm">
+        Your browser does not support the video tag.
+    </video>
+    <p>A spy, an assassin and a telepath come together to pose as a family, each for their own reasons, while hiding their true identities from each other.</p>
+
+    <br>
+    
+    <!-- Video 2 -->
+    <h2>Video 2: Your Name</h2>
+    <video width="480" height="270" autoplay muted loop>
+        <source src="your_name.mp4" type="video/mp4">
+        <source src="your_name.webm" type="video/webm">
+        Your browser does not support the video tag.
+    </video>
+    <p>Mitsuha Miyamizu, a high school girl, yearns to live the life of a boy in the bustling city of Tokyo—a dream that stands in stark contrast to her present life in the countryside. Meanwhile in the city, Taki Tachibana lives a busy life as a high school student while juggling his part-time job and hopes for a future in architecture.</p>
+</body>
+</html>

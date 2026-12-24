@@ -1,0 +1,83 @@
+<!--Lab 4.7 Accessible page. Create contact_us.html with a logo, a map in an iframe and a contact
+form. Make sure every image has meaningful alt text, the iframe has a title, every form control
+has a label, the first field is focused when the page opens, and every action can be reached with
+the Tab key. Write down the order in which the Tab key moves through the page.-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us - Prime College</title>
+</head>
+<body>
+
+    <!-- Header section with college logo -->
+    <header>
+        <img src="Prime-College-Logo.jpg"
+             alt="Prime College official logo"
+             width="120"
+             height="60">
+
+        <h1>Prime College</h1>
+        <p>Contact Us</p>
+    </header>
+
+    <hr>
+
+    <!-- College location using Google Maps -->
+    <section>
+        <h2>Our Location</h2>
+
+        <iframe
+            src="https://maps.google.com/maps?q=Prime%20College%2C%20Khusibu%2C%20Nayabazar%2C%20Kathmandu%2C%20Nepal&output=embed"
+            title="Google Maps showing the location of Prime College"
+            width="600"
+            height="400">
+        </iframe>
+    </section>
+
+    <hr>
+
+    <!-- Contact form -->
+    <section>
+        <h2>Contact Form</h2>
+
+        <form action="#" method="post">
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name"
+                   required autofocus>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone">
+            <br><br>
+            
+
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message"
+                      rows="5" cols="40"
+                      required></textarea>
+            <br><br>
+
+            <input type="submit" value="Send Message">
+            <input type="reset" value="Clear Form">
+
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- Footer section -->
+    <footer>
+        <p>Prime College, Khusibu, Nayabazar, Kathmandu, Nepal</p>
+    </footer>
+
+</body>
+</html>

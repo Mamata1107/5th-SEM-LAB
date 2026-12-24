@@ -1,0 +1,26 @@
+<!--Lab 4.3 iframe page. Create embed.html that shows three iframes, each with a title: one of your own
+pages from Module 1, a YouTube video using its embed link and your college location using a
+Google Maps embed link. Set a suitable width and height for each.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedded Content</title>
+</head>
+<body>
+    <h1>Embedded Pages and Maps</h1>
+    <h2>My Module 1 Page</h2>
+    <iframe src="../module1/index.html" title="My Module 1 home page" width="600" height="300"></iframe>
+    <h2>YouTube Video</h2>
+    <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID"
+        title="YouTube educational video" width="560" height="315"
+        allowfullscreen></iframe>
+    <h2>Prime College Location</h2>
+    <iframe
+        src="https://www.google.com/maps?q=Prime%20College%2C%20Khusibu%2C%20Nayabazar%2C%20Kathmandu%2C%20Nepal&amp;output=embed"
+        title="Map showing Prime College in Kathmandu" width="600" height="350"
+        loading="lazy"></iframe>
+</body>
+</html>
