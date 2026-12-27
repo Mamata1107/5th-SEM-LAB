@@ -1,0 +1,177 @@
+<!--Lab 1.10 Photo gallery of 16 images. Make a gallery page gallery.html inside module1/pages that
+shows 16 photos arranged in 4 rows of 4 images, each 150 pixels wide with alt text. Store the
+photos in three different places and load them with the correct relative paths:
+* the first row comes from a folder photos placed inside pages, next to the gallery page;
+* the second row comes from module1, the folder one level above the gallery page;
+* the third row comes from a folder images inside module1;
+* the fourth row comes from the lab folder, two levels above the gallery page.
+Give the gallery a heading, write a caption paragraph under each row, and make every image a
+link that opens the same photo in full size in a new tab.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Photo Gallery</title>
+</head>
+<body>
+
+    <!-- Main heading -->
+    <h1>My Photo Gallery</h1>
+
+    <p>Welcome to my photo gallery. Here are some beautiful flowers.</p>
+
+    <!-- First Row: Images from pages/photos folder -->
+    <h2>Row 1: Flowers</h2>
+
+    <table cellpadding="5">
+        <tr>
+            <td>
+                <a href="photos/redrose.jpg" target="_blank">
+                    <img src="photos/redrose.jpg" width="150" height="150" alt="Red Rose">
+                </a>
+            </td>
+
+            <td>
+                <a href="photos/sunflower.jpg" target="_blank">
+                    <img src="photos/sunflower.jpg" width="150" height="150" alt="Yellow Sunflower">
+                </a>
+            </td>
+
+            <td>
+                <a href="photos/pinktulip.jpg" target="_blank">
+                    <img src="photos/pinktulip.jpg" width="150" height="150"     alt="Pink Tulip">
+                </a>
+            </td>
+
+            <td>
+                <a href="photos/whitelily.jpg" target="_blank">
+                    <img src="photos/whitelily.jpg" width="150" height="150" alt="White Lily">
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4">
+                <p>These are beautiful flowers stored in the photos folder.</p>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Second Row: Images directly from module1 -->
+    <h2>Row 2: More Flowers</h2>
+
+    <table cellpadding="5">
+        <tr>
+            <td>
+                <a href="../purpleorchid.jpg" target="_blank">
+                    <img src="../purpleorchid.jpg" width="150" height="150" alt="Purple Orchid">
+                </a>
+            </td>
+
+            <td>
+                <a href="../pinkrose.jpg" target="_blank">
+                    <img src="../pinkrose.jpg" width="150" height="150" alt="Pink Rose">
+                </a>
+            </td>
+
+            <td>
+                <a href="../whitedaisy.jpg" target="_blank">
+                    <img src="../whitedaisy.jpg" width="150" height="150" alt="White Daisy">
+                </a>
+            </td>
+
+            <td>
+                <a href="../redhibiscus.jpg" target="_blank">
+                    <img src="../redhibiscus.jpg" width="150" height="150" alt="Red Hibiscus">
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4">
+                <p>This row contains flowers stored directly inside the module1 folder.</p>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Third Row: Images from module1/images folder -->
+    <h2>Row 3: Colorful Flowers</h2>
+
+    <table cellpadding="5">
+        <tr>
+            <td>
+                <a href="../images/marigold.jpg" target="_blank">
+                    <img src="../images/marigold.jpg" width="150" height="150" alt="Orange Marigold">
+                </a>
+            </td>
+
+            <td>
+                <a href="../images/lavender.jpg" target="_blank">
+                    <img src="../images/lavender.jpg" width="150" height="150" alt="Purple Lavender">
+                </a>
+            </td>
+
+            <td>
+                <a href="../images/cherry.jpg" target="_blank">
+                    <img src="../images/cherry.jpg" width="150" height="150" alt="Pink Cherry Blossom">
+                </a>
+            </td>
+
+            <td>
+                <a href="../images/bluehydrangea.jpg" target="_blank">
+                    <img src="../images/bluehydrangea.jpg" width="150" height="150" alt="Blue Hydrangea">
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4">
+                <p>This row contains colorful flowers stored in the images folder.</p>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Fourth Row: Images from the main Lab folder -->
+    <h2>Row 4: Beautiful Nature</h2>
+
+    <table cellpadding="5">
+        <tr>
+            <td>
+                <a href="../../jasmine.jpg" target="_blank">
+                    <img src="../../jasmine.jpg" width="150" height="150" alt="White Jasmine">
+                </a>
+            </td>
+
+            <td>
+                <a href="../../red-poppy.jpg" target="_blank">
+                    <img src="../../red-poppy.jpg" width="150" height="150" alt="Red Poppy">
+                </a>
+            </td>
+
+            <td>
+                <a href="../../daffodil.jpg" target="_blank">
+                    <img src="../../daffodil.jpg" width="150" height="150" alt="Yellow Daffodil">
+                </a>
+            </td>
+
+            <td>
+                <a href="../../pinklotus.jpg" target="_blank">
+                    <img src="../../pinklotus.jpg" width="150" height="150"  alt="Pink Lotus">
+                </a>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="4">
+                <p>These flowers are stored directly inside the main Lab folder.</p>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <p>Thank you for visiting my photo gallery!</p>
+
+</body>
+</html>
